@@ -1,0 +1,1 @@
+از فایل START-HERE.html شروع کنید. راهنمای متنی کامل در پوشه 02-guide است. پوشه 01-code کپی نسخه نهایی aris/avan است، نه نسخه قدیمی labs. آدرس اجرا: https://arashcoder.dev/avan/
